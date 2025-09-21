@@ -1,0 +1,250 @@
+body {
+  margin: 0;
+  font-family: 'Roboto', Arial, sans-serif;
+  background-color: #111;
+  color: #fff;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  margin: 0 0 15px;
+  font-weight: bold;
+  color: #e10600;
+}
+
+p {
+  margin: 0 0 15px;
+  font-size: 16px;
+  text-align: justify;
+}
+
+a {
+  color: #fff;
+  text-decoration: none;
+}
+a:hover {
+  color: #e10600;
+}
+
+#header {
+  background-color: #a10a0a;
+  text-align: center;
+  padding: 10px;
+}
+#header h1 {
+  margin: 5px 0;
+}
+#header p {
+  margin: 0;
+  font-size: 14px;
+  text-align: center;
+}
+#header img {
+  max-width: 120px;
+  height: auto;
+  display: block;
+  margin: 0 auto 5px;
+}
+
+#navbar {
+  background-color: #222;
+  text-align: center;
+  padding: 12px 0;
+}
+#navbar a {
+  display: inline-block;
+  margin: 0 20px;
+  font-weight: bold;
+}
+#navbar a:hover {
+  color: #e10600;
+}
+
+#sidebar {
+  float: left;
+  width: 220px;
+  background-color: #1a1a1a;
+  padding: 20px;
+  min-height: 100vh;
+}
+#sidebar h2 {
+  margin-bottom: 10px;
+}
+#sidebar ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+#sidebar ul li {
+  margin: 10px 0;
+}
+#sidebar ul li a {
+  color: #fff;
+}
+#sidebar ul li a:hover {
+  color: #e10600;
+}
+
+#content {
+  margin-left: 240px;
+  padding: 20px 40px;
+  background-color: #000;
+}
+#content h2 {
+  margin-top: 30px;
+  border-bottom: 1px solid #333;
+  padding-bottom: 5px;
+}
+
+.tribute-container {
+  max-width: 800px;
+  margin: 40px auto;
+  background: #111;
+  padding: 20px 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(225, 6, 0, 0.4);
+  text-align: center;
+}
+.tribute-container img {
+  max-width: 300px;
+  border-radius: 10px;
+  margin: 20px 0;
+  border: 3px solid #e10600;
+}
+.achievements {
+  text-align: left;
+  margin-top: 20px;
+}
+.achievements h3 {
+  margin-bottom: 10px;
+}
+.achievements ul {
+  list-style: disc;
+  padding-left: 20px;
+  margin: 0;
+}
+
+.table-container,
+.form-container {
+  max-width: 800px;
+  margin: 30px auto;
+  background: #111;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(225, 6, 0, 0.4);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+table th, table td {
+  border: 1px solid #e10600;
+  padding: 10px;
+  text-align: center;
+}
+table th {
+  background: #e10600;
+  color: #fff;
+}
+table tr:nth-child(even) {
+  background: #222;
+}
+
+form label {
+  display: block;
+  margin: 10px 0 5px;
+  text-align: left;
+}
+form input, form textarea {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #e10600;
+  border-radius: 4px;
+  background: #000;
+  color: #fff;
+}
+form button {
+  background: #e10600;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+}
+form button:hover {
+  background: #b10500;
+}
+
+#footer {
+  clear: both;
+  background-color: #222;
+  text-align: center;
+  padding: 12px;
+  margin-top: 20px;
+  font-size: 14px;
+}
+#footer p {
+  margin: 0;
+  text-align: center;
+}
+.form-container {
+  width: 520px;               
+  margin: 40px auto;          
+  background: #111;           
+  padding: 20px;
+  border-radius: 8px;        
+  box-shadow: 0 0 15px rgba(225, 6, 0, 0.4);
+}
+
+#feedback-form label {        
+  display: block;
+  font-weight: 700;
+  margin: 10px 0 6px;
+  text-align: left;
+}
+
+.field {                      
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px;
+  margin-bottom: 14px;
+  border: 1px solid #e10600;
+  border-radius: 4px;
+  background: #000;
+  color: #fff;
+}
+
+.radio-group {
+  display: flex;
+  justify-content: flex-start;
+  gap: 20px;          /* расстояние между Yes и No */
+  border: 1px solid #333;
+  padding: 10px 12px;
+  border-radius: 6px;
+  margin: 6px 0 14px;
+}
+
+.radio {
+  display: flex;          /* label и input в одной строке */
+  align-items: center;    /* выравниваем кружок и текст по центру */
+  gap: 6px;               /* отступ между кружком и текстом */
+  margin-right: 18px;
+  margin-bottom: 8px;
+  font-weight: 400;
+}
+
+
+.btn-submit {                
+  background: #e10600;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;         
+  cursor: pointer;
+}
+.btn-submit:hover {           
+  background: #b10500;
+}

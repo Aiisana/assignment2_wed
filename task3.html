@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>F1 Standings & Feedback</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <div id="header">
+    <h1>F1 Standings & Feedback</h1>
+    <p>Task 3 Page</p>
+  </div>
+
+  <!-- Navbar -->
+  <div id="navbar">
+    <a href="index.html">Task 1</a>
+    <a href="task2.html">Task 2</a>
+    <a href="task3.html">Task 3</a>
+    <a href="#">Task 4</a>
+  </div>
+
+  <!-- Table -->
+  <div class="table-container">
+    <h2>Driver Standings 2025 (Example)</h2>
+    <table>
+      <tr>
+        <th>Position</th>
+        <th>Driver</th>
+        <th>Team</th>
+        <th>Points</th>
+      </tr>
+      <tr>
+        <td>1</td>
+        <td>Max Verstappen</td>
+        <td>Red Bull Racing</td>
+        <td>230</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Lewis Hamilton</td>
+        <td>Mercedes</td>
+        <td>198</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>Charles Leclerc</td>
+        <td>Ferrari</td>
+        <td>175</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>Lando Norris</td>
+        <td>McLaren</td>
+        <td>160</td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="form-container">
+    <h2>Feedback Form</h2>
+
+    <form id="feedback-form" action="#" method="post">
+        <!-- Name -->
+        <label for="name">Name</label>
+        <input class="field" type="text" id="name" name="name" placeholder="Your name" required>
+
+        <!-- Email -->
+        <label for="email">Email</label>
+        <input class="field" type="email" id="email" name="email" placeholder="your@email.com" required>
+
+        <!-- Role -->
+        <label for="role">Role</label>
+        <select class="field" id="role" name="role">
+        <option>Student</option>
+        <option>Teacher</option>
+        <option>Other</option>
+        </select>
+
+        <!-- Yes / No (radio) -->
+        <fieldset class="radio-group">
+        <legend>Do you like this website?</legend>
+        <label class="radio"><input type="radio" name="like" value="yes" required> Yes</label>
+        <label class="radio"><input type="radio" name="like" value="no"> No</label>
+        </fieldset>
+
+        <!-- Comments -->
+        <label for="comments">Comments</label>
+        <textarea class="field" id="comments" name="comments" rows="4" placeholder="Write your comments here..."></textarea>
+
+        <!-- Submit -->
+        <button type="submit" class="btn-submit">Send</button>
+    </form>
+    </div>
+
+  <!-- Footer -->
+  <div id="footer">
+    <p>© 2025 F1 Standings. All rights reserved.</p>
+  </div>
+</body>
+</html>
